@@ -1,34 +1,34 @@
-# Sushil Pawar
+<img width="100%" src="./profile-header.svg" alt="Sushil Pawar · Full Stack Developer · Pune, India · Computer Engineering 2027">
 
-**Full Stack Developer** · Pune, India · B.Tech in Computer Engineering, Class of 2027
+<p><a href="https://www.linkedin.com/in/sushil-pawar-04b609330/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/sushilpawar/"><strong>LeetCode</strong></a> &nbsp;·&nbsp; <a href="mailto:sushilpawar2321@gmail.com"><strong>Email</strong></a></p>
 
-[LinkedIn](https://www.linkedin.com/in/sushil-pawar-04b609330/) · [LeetCode](https://leetcode.com/u/sushilpawar/) · [Email](mailto:sushilpawar2321@gmail.com)
+<p>I build full-stack applications with React and Node.js. I’m looking for a software developer role starting in 2027.</p>
 
-I build web applications with React, Node.js and MongoDB. I’m looking for full-time software development roles starting in 2027.
+<h2>Selected projects</h2>
 
-## Selected projects
+<table>
+<tr><td>
+<p><strong><a href="https://github.com/Ss2809/Cloud-Video-streaming-platfrom">StreamCloud ↗</a></strong></p>
+<p>Streams video from 360p to 1080p. Background workers process uploads while the API stays available for playback requests.</p>
+<p><code>React</code> <code>AWS S3</code> <code>SQS</code> <code>FFmpeg</code> <code>HLS</code></p>
+</td></tr>
+<tr><td>
+<p><strong><a href="https://github.com/Ss2809/BharatAccess-AI">BharatAccess AI ↗</a></strong></p>
+<p>Guides users through forms in Marathi, Hindi and English. Users can review each entry extracted from a document before filling the form.</p>
+<p><code>Chrome Extension</code> <code>JavaScript</code> <code>Tesseract.js</code></p>
+</td></tr>
+<tr><td>
+<p><strong><a href="https://github.com/Ss2809/Online_Retail_ML">Online Retail Analytics ↗</a></strong></p>
+<p>Groups shoppers by purchase history and flags unusual buying patterns in an interactive dashboard.</p>
+<p><code>Python</code> <code>K-means</code> <code>Isolation Forest</code> <code>Streamlit</code></p>
+</td></tr>
+</table>
 
-### [StreamCloud](https://github.com/Ss2809/Cloud-Video-streaming-platfrom) · Video streaming
+<h2>Experience</h2>
 
-Videos upload directly to Amazon S3 using pre-signed URLs. An SQS queue lets FFmpeg workers process uploads independently of the Express API. The React player streams video through CloudFront and adapts playback quality from 360p to 1080p.
+<p><strong>Full Stack Developer Intern</strong> · L&amp;D Infotech · Jun–Dec 2026</p>
+<p>I automated attendance using each employee’s first login of the day and built a chatbot that searches internal records with MongoDB Atlas Vector Search.</p>
 
-### [BharatAccess AI](https://github.com/Ss2809/BharatAccess-AI) · Multilingual Chrome extension
+<h2>Tech stack</h2>
 
-I built a form assistant that guides users through one question at a time in Marathi, Hindi or English. It reads documents locally with Tesseract.js and lets users review suggested entries before filling a field.
-
-### [Online Retail Analytics](https://github.com/Ss2809/Online_Retail_ML) · Customer segmentation
-
-I grouped customers by how recently they purchased, how often they returned and how much they spent. A Streamlit dashboard lets users compare K-means segments and explore unusual purchasing patterns flagged by Isolation Forest.
-
-## Internship
-
-**Full Stack Developer Intern · L&D Infotech** · June–December 2026
-
-I worked on a service management platform for field technicians, managers and administrators. I automated attendance using the first login of the day and integrated a chatbot that retrieves internal records with MongoDB Atlas Vector Search.
-
-## Tools I use
-
-- **Web** · JavaScript, React, Tailwind CSS, Node.js, Express
-- **Data** · MongoDB, MySQL, Python, pandas, scikit-learn
-- **Cloud** · Amazon S3, SQS, CloudFront
-- **Algorithms** · Java
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg" alt="React" title="React" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/java/java-original.svg" alt="Java" title="Java" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" alt="Python" title="Python" height="34" width="34"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg" alt="Git" title="Git" height="34" width="34"> &nbsp; </p>
