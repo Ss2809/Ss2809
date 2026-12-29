@@ -1,53 +1,34 @@
-<div align="center">
+# Sushil Pawar
 
-# SUSHIL PAWAR
+**Full Stack Developer** · Pune, India · B.Tech in Computer Engineering, Class of 2027
 
-`FULL STACK DEVELOPER` · `DSA` · `COMPUTER ENGINEERING`
+[LinkedIn](https://www.linkedin.com/in/sushil-pawar-04b609330/) · [LeetCode](https://leetcode.com/u/sushilpawar/) · [Email](mailto:sushilpawar2321@gmail.com)
 
-<br>
+I build web applications with React, Node.js and MongoDB. I’m looking for full-time software development roles starting in 2027.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Turning+ideas+into+software.;Learning+how+systems+work.;Writing+code.+Solving+problems.;Always+building+better+foundations."/>
+## Selected projects
 
-<br><br>
+### [StreamCloud](https://github.com/Ss2809/Cloud-Video-streaming-platfrom) · Video streaming
 
-<a href="mailto:sushilpawar2321@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-58A6FF?style=flat-square&logo=gmail&logoColor=0D1117"/>
-</a>
-&nbsp;
-<a href="https://github.com/Ss2809">
-<img src="https://img.shields.io/badge/GITHUB-C9D1D9?style=flat-square&logo=github&logoColor=0D1117"/>
-</a>
+Videos upload directly to Amazon S3 using pre-signed URLs. An SQS queue lets FFmpeg workers process uploads independently of the Express API. The React player streams video through CloudFront and adapts playback quality from 360p to 1080p.
 
-</div>
+### [BharatAccess AI](https://github.com/Ss2809/BharatAccess-AI) · Multilingual Chrome extension
 
-<br>
+I built a form assistant that guides users through one question at a time in Marathi, Hindi or English. It reads documents locally with Tesseract.js and lets users review suggested entries before filling a field.
 
----
+### [Online Retail Analytics](https://github.com/Ss2809/Online_Retail_ML) · Customer segmentation
 
-<div align="center">
+I grouped customers by how recently they purchased, how often they returned and how much they spent. A Streamlit dashboard lets users compare K-means segments and explore unusual purchasing patterns flagged by Isolation Forest.
 
-### `WHO AM I`
+## Internship
 
-**Computer Engineering Student**  
-focused on **Full Stack Development, DSA & Software Engineering**
+**Full Stack Developer Intern · L&D Infotech** · June–December 2026
 
-</div>
+I worked on a service management platform for field technicians, managers and administrators. I automated attendance using the first login of the day and integrated a chatbot that retrieves internal records with MongoDB Atlas Vector Search.
 
-<br>
+## Tools I use
 
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│   $ whoami                                                  │
-│                                                             │
-│   sushil@developer:~$                                       │
-│                                                             │
-│   ├── role        →  Full Stack Developer                   │
-│   ├── education   →  Computer Engineering                   │
-│   ├── focus       →  DSA + Web Development                  │
-│   ├── backend     →  Node.js / REST APIs                    │
-│   ├── database    →  MongoDB / MySQL                        │
-│   ├── frontend    →  React / JavaScript                     │
-│   └── learning    →  Cloud / System Design                  │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+- **Web** · JavaScript, React, Tailwind CSS, Node.js, Express
+- **Data** · MongoDB, MySQL, Python, pandas, scikit-learn
+- **Cloud** · Amazon S3, SQS, CloudFront
+- **Algorithms** · Java
